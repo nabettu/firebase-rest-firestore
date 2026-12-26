@@ -27,7 +27,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: "24.x"
+          node-version: "26.x"
           registry-url: "https://registry.npmjs.org"
 
       # 既知の悪性パッケージを install 前に止める（Takumi Guard。匿名モードでシークレット不要）
